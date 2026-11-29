@@ -25,6 +25,11 @@ glibc (2.38-6deepin33) unstable; urgency=medium
     Upstream:
     https://sourceware.org/git/?p=glibc.git;a=commit;h=3ccbe46830772e17c
     460a1d28a884a7c59b03d35
+  * fix(cve): CVE-2026-100290 (unknown) - posix: Fix double free after
+    allocation failure in regcomp and regexec (BZ 34991, CVE-2026-
+    100290)   Upstream:
+    https://github.com/bminor/glibc/commit/2a605083deb2c26e93b3be9943f51
+    39e932c9f96
 
  -- deepin-ci-robot <packages@deepin.org>  Thu, 29 Oct 2026 21:32:50 +0800
 
