@@ -34,6 +34,10 @@ glibc (2.38-6deepin34) unstable; urgency=medium
     encoders read past input bounds (bug 34914)   Upstream:
     https://github.com/bminor/glibc/commit/77fe280828e85ac329e5644e85464
     40e9c1b0453
+  * fix(cve): CVE-2026-121758 (unknown) - iconv: ISO-2022-CN-EXT: fix SO
+    handling without a designation (bug 34774)   Upstream:
+    https://github.com/bminor/glibc/commit/170ee485fa89b95c3bb7d5606c981
+    2c6c100c9be
 
  -- deepin-ci-robot <packages@deepin.org>  Thu, 29 Oct 2026 21:32:50 +0800
 
