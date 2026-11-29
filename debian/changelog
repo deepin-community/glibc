@@ -16,6 +16,10 @@ glibc (2.38-6deepin33) unstable; urgency=medium
     using LANGUAGE env var [BZ #17142, CVE-2026-84243]   Upstream:
     https://github.com/bminor/glibc/commit/03067f3c5e39aec5ec250a44bc1b3
     95a1afd45e8
+  * fix(cve): CVE-2026-126765 (unknown) - posix: Fix double free after
+    allocation failure in glob (BZ 34993)   Upstream:
+    https://github.com/bminor/glibc/commit/b21dfcc4121b9a1b46e6f3cdafa69
+    94824ed6fb0
 
  -- deepin-ci-robot <packages@deepin.org>  Thu, 29 Oct 2026 21:32:50 +0800
 
