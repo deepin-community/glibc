@@ -30,6 +30,10 @@ glibc (2.38-6deepin33) unstable; urgency=medium
     100290)   Upstream:
     https://github.com/bminor/glibc/commit/2a605083deb2c26e93b3be9943f51
     39e932c9f96
+  * fix(cve): CVE-2026-124024 (unknown) - iconvdata: IBM1390/IBM1399
+    encoders read past input bounds (bug 34914)   Upstream:
+    https://github.com/bminor/glibc/commit/77fe280828e85ac329e5644e85464
+    40e9c1b0453
 
  -- deepin-ci-robot <packages@deepin.org>  Thu, 29 Oct 2026 21:32:50 +0800
 
