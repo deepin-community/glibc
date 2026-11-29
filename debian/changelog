@@ -12,6 +12,10 @@ glibc (2.38-6deepin33) unstable; urgency=medium
     in strncasecmp (bug 34683, CVE-2026-97399)   Upstream:
     https://sourceware.org/git/?p=glibc.git;a=commit;h=e622f82ea8797704a
     c8f761f88ed3e429e97fedd
+  * fix(cve): CVE-2026-84243 (high) - intl: Restrict path traversal when
+    using LANGUAGE env var [BZ #17142, CVE-2026-84243]   Upstream:
+    https://github.com/bminor/glibc/commit/03067f3c5e39aec5ec250a44bc1b3
+    95a1afd45e8
 
  -- deepin-ci-robot <packages@deepin.org>  Thu, 29 Oct 2026 21:32:50 +0800
 

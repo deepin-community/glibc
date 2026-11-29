@@ -202,3 +202,4 @@ any/local-tst-support-descriptors-cross-device.diff
 CVE-2026-86805.patch
 CVE-2026-89092.patch
 CVE-2026-97399.patch
+CVE-2026-84243.patch
