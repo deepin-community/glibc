@@ -20,6 +20,11 @@ glibc (2.38-6deepin33) unstable; urgency=medium
     allocation failure in glob (BZ 34993)   Upstream:
     https://github.com/bminor/glibc/commit/b21dfcc4121b9a1b46e6f3cdafa69
     94824ed6fb0
+  * fix(cve): CVE-2026-115819 (medium) - stdio-common: Fix double null
+    terminator in wide scanf %s and %[ (BZ 34989, CVE-2026-115819)
+    Upstream:
+    https://sourceware.org/git/?p=glibc.git;a=commit;h=3ccbe46830772e17c
+    460a1d28a884a7c59b03d35
 
  -- deepin-ci-robot <packages@deepin.org>  Thu, 29 Oct 2026 21:32:50 +0800
 
