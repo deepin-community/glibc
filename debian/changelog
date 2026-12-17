@@ -4,6 +4,10 @@ glibc (2.38-6deepin37) unstable; urgency=medium
     overlong server responses with RES_NOAAAA (bug 35140)   Upstream:
     https://sourceware.org/git/?p=glibc.git;a=commit;h=696be13f52bdb454b
     b5b901f1362dc9e7b410056
+  * fix(cve): CVE-2026-145112 (low) - posix: Fix double free in
+    re_copy_regs (BZ 35136, CVE-2026-145112)   Upstream:
+    https://github.com/just-
+    mirror/glibc/commit/7c3b68a4f9c40fbaade20242bf163f8a1b942aca
 
  -- deepin-ci-robot <packages@deepin.org>  Fri, 18 Dec 2026 00:10:47 +0800
 
