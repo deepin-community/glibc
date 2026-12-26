@@ -1,3 +1,12 @@
+glibc (2.38-6deepin38) unstable; urgency=medium
+
+  * fix(cve): CVE-2026-146837 (high) - catgets: Restrict path traversal
+    in catopen (bug 35137)   Upstream:
+    https://github.com/gnutools/glibc/commit/11c1c2a94c5b5c22a028cfc98f4
+    e8974f5305add
+
+ -- deepin-ci-robot <packages@deepin.org>  Sat, 26 Dec 2026 08:04:22 +0800
+
 glibc (2.38-6deepin37) unstable; urgency=medium
 
   * fix(cve): CVE-2026-148716 (low) - CVE-2026-148716: resolv: Handle
